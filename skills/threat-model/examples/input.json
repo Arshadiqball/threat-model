@@ -1,0 +1,15 @@
+{
+  "schema": [
+    "spoofing",
+    "tampering",
+    "repudiation",
+    "disclosure",
+    "denial",
+    "elevation"
+  ],
+  "used": [
+    "spoofing",
+    "tampering",
+    "elevation"
+  ]
+}
